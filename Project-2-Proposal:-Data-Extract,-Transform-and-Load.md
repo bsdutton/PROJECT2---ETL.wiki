@@ -10,6 +10,7 @@ In this ETL project, we aim to explore the movie dataset from Kaggle. We will ma
 ### Data source:
 https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset?select=ratings.csv
 https://www.kaggle.com/datasets/grouplens/movielens-20m-dataset
+
 Three tables we are going to use: 
 * links_small.csv
 * movies_metadata.csv
