@@ -28,6 +28,6 @@ Three tables we are going to use:
 * PostgreSQL
 
 ### Description of Findings:
-1. We will first extract data from the CSV tables by pandas and transform them into data frames. 
+1. We will first extract and clean the data from the CSV tables by pandas and transform them into data frames. 
 2. We will load the data into a database using SQLAlchemy and the final database is in PostgreSQL. 
 3. Lastly, with the database, we will join tables and find the top 100 movies based on the ratings. 
