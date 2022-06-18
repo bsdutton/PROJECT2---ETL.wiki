@@ -4,11 +4,16 @@
 * Vasanta Prayaga
 * Yuntian Xue
 
-### Topic: 
-	Database of TV shows and movies in N
+### Introduction: 
+In this ETL project, we aim to explore the movie dataset from Kaggle. We will mainly work on CSV tables and try to practice basic ETL on the datasets we found.
 
 ### Data source:
-* https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset?select=ratings.csv	
+https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset?select=ratings.csv
+https://www.kaggle.com/datasets/grouplens/movielens-20m-dataset
+Three tables we are going to use: 
+* links_small.csv
+* movies_metadata.csv
+* ratings_small.csv
 
 
 ### Data Extract and Transformation Tools:
@@ -22,6 +27,6 @@
 * PostgreSQL
 
 ### Description of Findings:
-1. We are interested to know top 5 TV shows/movies during COVID from 2020 to 2022. 
-2. We can also see if there are any differences 
-3. W
+1. We will first extract data from the CSV tables by pandas and transform them into data frames. 
+2. We will load the data into a database using SQLAlchemy and the final database is in PostgreSQL. 
+3. Lastly, with the database, we will join tables and find the top 100 movies based on the ratings. 
