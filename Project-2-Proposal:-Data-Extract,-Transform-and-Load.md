@@ -16,7 +16,6 @@ Three tables we are going to use:
 * movies_metadata.csv
 * ratings_small.csv
 
-
 ### Data Extract and Transformation Tools:
 * Python
 * Pandas
@@ -31,3 +30,6 @@ Three tables we are going to use:
 1. We will first extract and clean the data from the CSV tables by pandas and transform them into data frames. 
 2. We will load the data into a database using SQLAlchemy and the final database is in PostgreSQL. 
 3. Lastly, with the database, we will join tables and find the top 100 movies based on the ratings. 
+
+### Task Distributions:
+We will do data extraction, clean, transform, and load together. Each team member will come up with their own data analysis ideas and draw conclusions. 
