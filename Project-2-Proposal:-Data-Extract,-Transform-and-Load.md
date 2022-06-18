@@ -1,5 +1,6 @@
 ### Team Members:
 * Ali Saghafi
+* Laurane Gerber
 * Scott Dutton
 * Vasanta Prayaga
 * Yuntian Xue
