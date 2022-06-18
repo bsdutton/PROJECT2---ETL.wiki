@@ -1,5 +1,3 @@
-# Project 2: Data Extract, Transform, and Load
-
 ### Team Members:
 * Ali Saghafi
 * Scott Dutton
